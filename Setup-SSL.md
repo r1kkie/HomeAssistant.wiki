@@ -9,6 +9,7 @@ git clone https://github.com/letsencrypt/letsencrypt
 ```
 cd letsencrypt
 ```
+Paste the following command, change email and adress
 ```
 ./letsencrypt-auto certonly --email youremail@address.com -d example.duckdns.org
 ```
