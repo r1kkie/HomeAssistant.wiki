@@ -18,7 +18,7 @@ Note ttyUSB0
 sudo nano /etc/lirc/hardware.conf
 ```
 Change LIRCD_ARGS="" till `LIRC_ARGS="-d /dev/ttyUSB0"`
-Change LOAD_MODULES till `false
+Change LOAD_MODULES till `false`
 Change DRIVER till `uirt2_raw`
 Ctrl + X -> Y to save and exit
 
