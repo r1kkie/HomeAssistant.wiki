@@ -55,8 +55,7 @@ force create mode = 0777
 force directory mode = 0777
 hosts allow =
 ```
-
-4.Ctrl + X to save and exit
+Ctrl + X to save and exit
 
 5. Set up a user and password for samba share
 ```
