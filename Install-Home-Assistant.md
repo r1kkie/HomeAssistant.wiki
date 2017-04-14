@@ -8,4 +8,6 @@ Wait about 45 min for it to install.
 
 2. Run apt-get update when finished
 
-```sudo apt-get update
+```
+sudo apt-get update
+```
