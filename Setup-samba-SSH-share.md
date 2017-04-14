@@ -57,9 +57,10 @@ hosts allow =
 ```
 
 4.Ctrl + X to save and exit
+
 5. Set up a user and password for samba share
 ```
-share: sudo smbpasswd -a pi
+sudo smbpasswd -a pi
 ```
 6. Restart samba
 ```
