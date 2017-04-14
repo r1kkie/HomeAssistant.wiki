@@ -67,6 +67,13 @@ device {
     # fade = ""
   }
 }
+controller {
+  id = 1
+  # name = ""
+  type = 1
+  serial = "A703AJW6"
+}
+
 ```
 9. Restart telldus
 ```
