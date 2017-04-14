@@ -40,7 +40,7 @@ force directory mode = 0777
 hosts allow =
 
 [HOME ASSISTANT]
-path = /var/opt/homeassistant
+path = /home/homeassistant/.homeassistant/
 comment = No comment
 browsable = yes
 read only = no
