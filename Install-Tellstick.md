@@ -30,6 +30,44 @@ lsmod
 ```
 sudo nano /etc/tellstick.conf
 ```
+```
+user = "nobody"
+group = "plugdev"
+deviceNode = "/dev/tellstick"
+ignoreControllerConfirmation = "false"
+device {
+  id = 1
+  name = "Blind - Left"
+  controller = 0
+  protocol = "hasta"
+  model = "selflearningv2:rollertrol"
+  parameters {
+    # devices = ""
+    house = "39657"
+    unit = "1"
+    # code = ""
+    # system = ""
+    # units = ""
+    # fade = ""
+  }
+}
+device {
+  id = 2
+  name = "Blind - Right"
+  controller = 0
+  protocol = "hasta"
+  model = "selflearningv2:rollertrol"
+  parameters {
+    # devices = ""
+    house = "39657"
+    unit = "2"
+    # code = ""
+    # system = ""
+    # units = ""
+    # fade = ""
+  }
+}
+```
 9. Restart telldus
 ```
 sudo /etc/init.d/telldusd restart
