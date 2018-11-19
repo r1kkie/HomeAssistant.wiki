@@ -26,6 +26,9 @@ Press open and you will be asked to login, type in root. No password needed.
 
 Your are now SSH:ed as host.
 
+Links:
+https://developers.home-assistant.io/docs/en/hassio_debugging.html
+https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/create-with-putty/
 
 
 
