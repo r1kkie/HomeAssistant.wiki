@@ -1,0 +1,1 @@
+https://dresden-elektronik.github.io/deconz-rest-doc/configuration/#aquireapikey
