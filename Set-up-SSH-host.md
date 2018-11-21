@@ -11,7 +11,7 @@ Create a new text document and paste the public key in it and save and name it a
 
 Close PuTTy key generator.
 
-Place your aythorized_keys file in your root folder of resin-boot on your sd-card running hassio.
+Place your authorized_keys file in your root folder of resin-boot on your sd-card running hassio.
 
 Put back the sd card in your pie.
 
