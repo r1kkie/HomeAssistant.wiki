@@ -52,4 +52,5 @@ return msg;
 ``` 
 After this function node use the same flow as for you positive number. 
 
+![](https://raw.githubusercontent.com/r1kkie/HomeAssistant/master/Documentation%20Pictures/Node-Red%20controll%20dumb%20reciver/complete%20flow.PNG)
 
