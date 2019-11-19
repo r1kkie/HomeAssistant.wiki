@@ -4,9 +4,9 @@ Important note: This solution is the best i have come up with, its only gonna be
 
  Create an input_slider in your Home Assistant configuration.
 
-`input_number:`
-  `volume_control:`
-    `name: Volume`
-    `min: -50`
-    `max: -30`
-    `step: 1`
+> input_number:
+>   volume_control:
+>     name: Volume
+>     min: -50
+>     max: -30
+>     step: 1
