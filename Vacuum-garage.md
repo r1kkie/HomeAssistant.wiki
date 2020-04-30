@@ -3,15 +3,15 @@
 ## Hardware
 This is the hardware i used for this project.
 
-[Actuator 12v 100mm stroke](https://www.aliexpress.com/item/4000303591487.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv) 
-[Motor controller L298N](https://www.aliexpress.com/item/4000502293663.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv)
-[Wifi controller D1 mini](https://www.aliexpress.com/item/4000691470261.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv)
-[Push relase button](https://www.aliexpress.com/item/4000668820691.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv)
-12v power supply
-[IKEA Hinge](https://www.ikea.com/se/sv/p/utrusta-gangjaern-litet-foer-horisontell-doerr-vit-60204650/)
-3D printed parts
-Some pieces of wood
-Electrical wires
+* [Actuator 12v 100mm stroke](https://www.aliexpress.com/item/4000303591487.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv) 
+* [Motor controller L298N](https://www.aliexpress.com/item/4000502293663.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv)
+* [Wifi controller D1 mini](https://www.aliexpress.com/item/4000691470261.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv)
+* [Push relase button](https://www.aliexpress.com/item/4000668820691.html?spm=a2g0s.9042311.0.0.2b7a4c4d09olNv)
+* 12v power supply
+* [IKEA Hinge](https://www.ikea.com/se/sv/p/utrusta-gangjaern-litet-foer-horisontell-doerr-vit-60204650/)
+* 3D printed parts
+* Some pieces of wood
+* Electrical wires
 
 ## Electrical wiring
 ![](https://github.com/r1kkie/HomeAssistant/blob/master/Documentation%20Pictures/Vacuum%20garage/Vacuum_garage_wireing.png)
