@@ -24,94 +24,94 @@ I built a frame for easy assembly and installation to just slide the whole thing
 ## ESPhome
 This is the code for the garage door and upload to the d1 mini
 
-`esphome:
-  name: vacuum_garage
-  platform: ESP8266
-  board: d1_mini
+`esphome:`
+  `name: vacuum_garage`
+  `platform: ESP8266`
+  `board: d1_mini`
 
-wifi:
-  ssid: "your_wifi_ssid"
-  password: "your_password"
+`wifi:`
+  `ssid: "your_wifi_ssid"`
+  `password: "your_password"`
 
-  # Enable fallback hotspot (captive portal) in case wifi connection fails
-  ap:
-    ssid: "Vacuum Garage Fallback Hotspot"
-    password: "your_password"
+  `# Enable fallback hotspot (captive portal) in case wifi connection fails`
+  `ap:`
+    `ssid: "Vacuum Garage Fallback Hotspot"`
+    `password: "your_password"`
 
-captive_portal:
+`captive_portal:`
 
-# Enable logging
-logger:
+`# Enable logging`
+`logger:`
 
-# Enable Home Assistant API
-api:
-  password: "your_api_password"
+`# Enable Home Assistant API`
+`api:`
+  `password: "your_api_password"`
 
-ota:
-  password: "your_api_password"
+`ota:`
+  `password: "your_api_password"`
 
-output:
-  - platform: gpio
-    id: 'win_1'
-    pin: D1
-  - platform: gpio
-    id: 'win_2'
-    pin: D2
+`output:`
+  `- platform: gpio`
+    `id: 'win_1'`
+    `pin: D1`
+  `- platform: gpio`
+    `id: 'win_2'`
+    `pin: D2`
 
-switch:
-  - platform: output
-    name: "win1"
-    output: 'win_1'
-    id: win1
-  - platform: output
-    name: "win2"
-    output: 'win_2'
-    id: win2
+`switch:`
+  `- platform: output`
+    `name: "win1"`
+    `output: 'win_1'`
+    `id: win1`
+  `- platform: output`
+    `name: "win2"`
+    `output: 'win_2'`
+    `id: win2`
 
-cover:
-  - platform: template
-    name: "Garage Control"
-    id: win_open
-    optimistic: true
-    open_action:
-      - switch.turn_off: win1
-      - switch.turn_on: win2
-      - delay: 30s
-      - switch.turn_off: win2
-    close_action:
-      - switch.turn_off: win2
-      - switch.turn_on: win1
-      - delay: 30s
-      - switch.turn_off: win1
-    stop_action:
-      - switch.turn_off: win2
-      - switch.turn_off: win1
+`cover:`
+  `- platform: template`
+    `name: "Garage Control"`
+    `id: win_open`
+    `optimistic: true`
+    `open_action:`
+      `- switch.turn_off: win1`
+      `- switch.turn_on: win2`
+      `- delay: 30s`
+      `- switch.turn_off: win2`
+    `close_action:`
+      `- switch.turn_off: win2`
+      `- switch.turn_on: win1`
+      `- delay: 30s`
+      `- switch.turn_off: win1`
+    `stop_action:`
+      `- switch.turn_off: win2`
+      `- switch.turn_off: win1`
 
-binary_sensor:
-  - platform: gpio
-    pin: D3
-    name: "Garage Control Button"
-    filters:
-      invert:
-    on_press: 
-      then:
-        - lambda: |
-            if (id(win_open).state == cover::COVER_OPEN) {
-              if (id(win1).state){
-                // window is opening
-                id(win_open).stop();
-              } else {
-                // window is open and not moving
-                id(win_open).close();
-              }
-            } else {
-              if (id(win2).state){
-                // window is closing
-                id(win_open).stop();
-              } else {
-                // win is closed and not moving
-                id(win_open).open();
-              }
-            }`
+`binary_sensor:`
+  `- platform: gpio`
+    `pin: D3`
+    `name: "Garage Control Button"`
+    `filters:`
+      `invert:`
+    `on_press: `
+      `then:`
+        `- lambda: |`
+            `if (id(win_open).state == cover::COVER_OPEN) {`
+              `if (id(win1).state){`
+                `// window is opening`
+                `id(win_open).stop();`
+              `} else {`
+                `// window is open and not moving`
+                `id(win_open).close();`
+              `}`
+            `} else {`
+              `if (id(win2).state){`
+                `// window is closing`
+                `id(win_open).stop();`
+              `} else {`
+                `// win is closed and not moving`
+                `id(win_open).open();`
+              `}`
+            `}`
 
 And thats all.
